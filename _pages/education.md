@@ -10,8 +10,6 @@ author_profile: true
 **Ph.D., Health Economics**  
 Stanford University | Expected 2027  
 Ph.D. Minor in Economics (coursework completed)  
-Dissertation: *“Essays on Incentives, Institutions, and Access to Essential Health Goods.”*  
-Job Market Paper: *“Do Economic Incentives Increase Attendance at Blood Drives: Experimental Evidence from Sierra Leone.”*
 
 **M.A., Economics**  
 Stanford University
