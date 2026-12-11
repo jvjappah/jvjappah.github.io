@@ -37,10 +37,6 @@ author_profile: true
 - **ADVANCE Summer Institute Fellowship**  
   Stanford University
 
-- **NRSA/AHRQ-T32 Fellowship**  
-  U.S. Department of Health and Human Services, via Stanford University  
-  *Full funding for the first three years of the PhD program.*
-
 - **Frédéric Bastiat Fellowship**  
   Mercatus Center, Institute for Humane Studies
 
@@ -69,6 +65,10 @@ author_profile: true
 
 ## Scholarships
 
+- **NRSA/AHRQ-T32 Fellowship**  
+  U.S. Department of Health and Human Services, via Stanford University  
+  *Full funding for the first three years of the Ph.D. program.*
+
 - **Weill Cornell Graduate School Scholarship Award**  
   Cornell University  
   *Partial funding for M.S. training in Health Policy and Economics.*
@@ -83,4 +83,4 @@ author_profile: true
 
 - **Refugee Scholarship Assistance Award**  
   Assistance For All (AFAL), Buduburam Refugee Camp, Ghana  
-  *Application and educational-support assistance while living in Buduburam Camp.*
+  *Application and educational-support assistance while living in Buduburam Refugee Camp.*
